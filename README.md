@@ -1,4 +1,4 @@
-# Hi, I am Marina 👋
+﻿# Hi, I am Marina 👋
 
 **AI / ML Engineer** with 2+ years of hands-on experience across NLP, LLM systems, RAG pipelines, agentic workflows, computer vision, time-series anomaly detection, and geospatial data.
 
@@ -27,4 +27,3 @@
 
 - **[Kompas (TripMind AI)](https://github.com/colliiiis/Compass-travel-planner)** — AI travel planner & offline safety capsule ([Live App](https://travel-buddy-rus.lovable.app)).
 - **[PEFT Papers Bilingual RAG](https://github.com/colliiiis/peft-papers-rag)** — Bilingual RU/EN retrieval system over arXiv PEFT research papers.
-- **[Body Composition Calculator](https://github.com/colliiiis/Lean-Body-Mass-Calculator-Qt-C-lean-body-mass-calculator)** — Desktop medical utility built in C++ / Qt.
